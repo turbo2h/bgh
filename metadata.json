@@ -1,0 +1,6 @@
+{
+  "name": "BGSelfHighlight — Аддон для WoW Forever",
+  "description": "Микро-аддон для подсветки строки вашего персонажа в окне таблицы поля боя (PVPMatchScoreboard) в WoW Forever 1.60.1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
